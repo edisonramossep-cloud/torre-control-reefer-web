@@ -1,0 +1,22 @@
+[
+  {
+    "id": "POL-01",
+    "aseguradora": "Aseguradora Andina (ficticia)",
+    "cobertura": "ICC (A) – Todo riesgo de carga",
+    "coberturaPct": 100,
+    "deducibleUsd": 25000,
+    "excluyeRetraso": true,
+    "plazoAvisoHoras": 72,
+    "notas": "Cláusula estándar: excluye pérdida, daño o gasto causado por retraso, aun si el retraso se debe a un riesgo asegurado."
+  },
+  {
+    "id": "POL-02",
+    "aseguradora": "Seguros del Pacífico (ficticia)",
+    "cobertura": "ICC (A) + endoso de demora y falla de maquinaria",
+    "coberturaPct": 90,
+    "deducibleUsd": 40000,
+    "excluyeRetraso": false,
+    "plazoAvisoHoras": 48,
+    "notas": "Endoso que cubre deterioro por demora causada por avería del buque, con aviso dentro de 48 h."
+  }
+]

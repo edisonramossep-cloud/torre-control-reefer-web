@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { font-size: 16px; }
+body { @apply text-slate-900 antialiased; }
+.leaflet-container { font-family: inherit; background: #aad3df; }
+.leaflet-tooltip { font-size: 12px; }
+
+/* Impresión / PDF: oculta navegación y controles. */
+@media print {
+  .no-imprimir { display: none !important; }
+  body { background: white; }
+  main { padding: 0 !important; }
+  table { font-size: 10px; }
+}

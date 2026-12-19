@@ -1,0 +1,112 @@
+[
+  {
+    "id": "EMB-SAL-01",
+    "buque": "Maersk Saltoro",
+    "imo": "9784312",
+    "naviera": "Maersk",
+    "puertoOrigen": "San Antonio (Chile)",
+    "puertoDestino": "Nansha (China)",
+    "regionDestino": "asia",
+    "fechaZarpe": "2024-12-27T18:00:00Z",
+    "etasNaviera": [
+      { "fecha": "2024-12-27T18:00:00Z", "eta": "2025-01-20T06:00:00Z" },
+      { "fecha": "2025-01-16T09:00:00Z", "eta": "2025-01-25T00:00:00Z" },
+      { "fecha": "2025-01-24T09:00:00Z", "eta": "2025-02-05T00:00:00Z" },
+      { "fecha": "2025-02-04T12:00:00Z", "eta": "2025-02-17T08:00:00Z" }
+    ],
+    "velocidadServicioNudos": 18.6,
+    "ruta": [[-33.59, -71.62], [-32, -80], [-26, -105], [-16, -135], [-4, -162], [8, -185], [15, -205], [19.5, -228], [20.8, -238.5], [21.8, -243.5], [22.75, -246.38]],
+    "eventos": [
+      {
+        "tipo": "detencion",
+        "inicio": "2025-01-13T04:00:00Z",
+        "fin": "2025-02-04T06:00:00Z",
+        "velocidadPosteriorNudos": 10.17,
+        "descripcion": "Falla del motor principal; el buque queda a la deriva"
+      }
+    ],
+    "polizaId": "POL-01",
+    "arriboReal": "2025-02-17T08:00:00Z",
+    "notas": "Escenario basado en antecedentes públicos del caso Maersk Saltoro (temporada 2024-2025). Valores de la exportadora simulados."
+  },
+  {
+    "id": "EMB-AND-02",
+    "buque": "Andes Bloom",
+    "naviera": "Naviera Pacífico Sur (ficticia)",
+    "puertoOrigen": "San Antonio (Chile)",
+    "puertoDestino": "Shanghái (China)",
+    "regionDestino": "asia",
+    "fechaZarpe": "2024-12-18T12:00:00Z",
+    "etasNaviera": [{ "fecha": "2024-12-18T12:00:00Z", "eta": "2025-01-11T20:00:00Z" }],
+    "velocidadServicioNudos": 17.5,
+    "ruta": [[-33.59, -71.62], [-30, -90], [-15, -130], [5, -170], [20, -200], [28, -225], [30.5, -233], [31.23, -238.2]],
+    "eventos": [],
+    "polizaId": "POL-01"
+  },
+  {
+    "id": "EMB-CAP-03",
+    "buque": "Cap Pacífico",
+    "naviera": "TransAndes Line (ficticia)",
+    "puertoOrigen": "Valparaíso (Chile)",
+    "puertoDestino": "Hong Kong (China)",
+    "regionDestino": "asia",
+    "fechaZarpe": "2025-01-03T20:00:00Z",
+    "etasNaviera": [{ "fecha": "2025-01-03T20:00:00Z", "eta": "2025-01-27T20:00:00Z" }],
+    "velocidadServicioNudos": 18.5,
+    "ruta": [[-33.03, -71.63], [-31, -82], [-25, -107], [-15, -137], [-3, -163], [9, -186], [15.5, -206], [19.6, -228], [20.9, -238.5], [22, -243.5], [22.3, -245.83]],
+    "eventos": [],
+    "polizaId": "POL-02"
+  },
+  {
+    "id": "EMB-SOU-04",
+    "buque": "Southern Reefer",
+    "naviera": "Oriente Reefer Lines (ficticia)",
+    "puertoOrigen": "San Antonio (Chile)",
+    "puertoDestino": "Shekou (China)",
+    "regionDestino": "asia",
+    "fechaZarpe": "2024-12-30T10:00:00Z",
+    "etasNaviera": [{ "fecha": "2024-12-30T10:00:00Z", "eta": "2025-01-21T10:00:00Z" }],
+    "velocidadServicioNudos": 18,
+    "ruta": [[-33.59, -71.62], [-32.5, -81], [-26.5, -106], [-16.5, -136], [-4.5, -163], [7.5, -186], [14.5, -206], [19.4, -228], [20.7, -238.5], [21.9, -243.5], [22.48, -246.1]],
+    "eventos": [],
+    "polizaId": "POL-01",
+    "notas": "Fruta con almacenaje previo en frigorífico antes del embarque (menor vida útil restante)."
+  },
+  {
+    "id": "EMB-OCE-05",
+    "buque": "Ocean Valparaíso",
+    "naviera": "Naviera Pacífico Sur (ficticia)",
+    "puertoOrigen": "Valparaíso (Chile)",
+    "puertoDestino": "Busan (Corea del Sur)",
+    "regionDestino": "asia",
+    "fechaZarpe": "2025-01-10T15:00:00Z",
+    "etasNaviera": [{ "fecha": "2025-01-10T15:00:00Z", "eta": "2025-02-01T15:00:00Z" }],
+    "velocidadServicioNudos": 18,
+    "ruta": [[-33.03, -71.63], [-28, -95], [-10, -140], [10, -175], [25, -200], [32, -222], [34.2, -229], [35.1, -230.96]],
+    "eventos": [],
+    "polizaId": "POL-02"
+  },
+  {
+    "id": "EMB-BLU-06",
+    "buque": "Blue Antarctic",
+    "naviera": "TransAndes Line (ficticia)",
+    "puertoOrigen": "Coronel (Chile)",
+    "puertoDestino": "Róterdam (Países Bajos)",
+    "regionDestino": "europa",
+    "fechaZarpe": "2025-01-05T08:00:00Z",
+    "etasNaviera": [
+      { "fecha": "2025-01-05T08:00:00Z", "eta": "2025-01-26T08:00:00Z" },
+      { "fecha": "2025-01-07T12:00:00Z", "eta": "2025-01-27T18:00:00Z" }
+    ],
+    "velocidadServicioNudos": 16,
+    "ruta": [[-37.03, -73.16], [-45, -76], [-52.6, -74.5], [-52.4, -69], [-40, -50], [-10, -30], [10, -25], [36, -12], [44, -10], [49, -5], [50.5, 1], [51.95, 4.1]],
+    "eventos": [
+      {
+        "tipo": "desvio",
+        "inicio": "2025-01-07T12:00:00Z",
+        "descripcion": "Desvío por el Estrecho de Magallanes por restricciones en el Canal de Panamá (simulado)"
+      }
+    ],
+    "polizaId": "POL-02"
+  }
+]

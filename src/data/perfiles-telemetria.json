@@ -1,0 +1,870 @@
+[
+  {
+    "contenedorId": "MNBU7167930",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU7319945",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU4975214",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU9164919",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU5688013",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU7665742",
+    "setpointC": 0,
+    "cortesSenal": [
+      {
+        "desde": "2025-01-19T03:00:00Z",
+        "hasta": "2025-01-19T07:00:00Z"
+      }
+    ],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU5972272",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU8364804",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU2046663",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU4403939",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU4310348",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU6473679",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU6353396",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU2480828",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU1781874",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU1328791",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU9103195",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU6266115",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU8217043",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU2910385",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU3753953",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU4128930",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU2702859",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU4566387",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU3665699",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU3001555",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU7123309",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU2147530",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU9044050",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU8875743",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU9971171",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU9762612",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU8326070",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU6791690",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU1411231",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU3017000",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU1301867",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU7179566",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU9783301",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "MNBU6335643",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU6728041",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5020736",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5093049",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5671194",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU1452650",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU6090276",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU3290481",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5106803",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5903601",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU8777127",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU1510099",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU7706828",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU3843191",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU4827467",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU6225535",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU6761646",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU1347736",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU4703717",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU4456809",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU9288457",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU9092572",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU9002516",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU1760588",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU9746288",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU5048313",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU7762504",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU8356372",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU2257372",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU9583637",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU5626983",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU7480394",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU1428887",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU7822856",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU8023366",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU6664611",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU5904071",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU6175523",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU6803722",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU1545800",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU2652042",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU7199319",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU3855002",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU6912277",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU6180638",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU1865660",
+    "setpointC": 0,
+    "cortesSenal": [
+      {
+        "desde": "2025-01-14T02:00:00Z",
+        "hasta": "2025-01-15T06:00:00Z"
+      }
+    ],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU2284233",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU2226788",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU9068489",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [
+      {
+        "desde": "2025-01-13T20:00:00Z",
+        "hasta": "2025-01-15T08:00:00Z",
+        "deltaC": 2.2
+      }
+    ],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU2835681",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU2671401",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU1838290",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU4395128",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU5338884",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU9866909",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "SZLU1428362",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5103131",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU9728364",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU6693639",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU4461629",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU5912964",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU7746712",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU7147611",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU9300231",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU8232940",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU1684172",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU7430637",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU2232120",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU8632967",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "CRLU8918415",
+    "setpointC": 0,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU2857130",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU1877888",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU1049230",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU1642991",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": [
+      {
+        "desde": "2025-01-14T09:00:00Z",
+        "hasta": "2025-01-14T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "contenedorId": "TRIU2794978",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU6189743",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU4943330",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU8170747",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU3009220",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU3506931",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU8331780",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  },
+  {
+    "contenedorId": "TRIU2328033",
+    "setpointC": 0.5,
+    "cortesSenal": [],
+    "excursiones": [],
+    "sinEnergia": []
+  }
+]

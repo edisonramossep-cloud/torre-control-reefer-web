@@ -1,0 +1,9 @@
+[
+  { "id": "MER-HKG", "puerto": "Hong Kong", "pais": "China (RAE)", "region": "asia", "coordenada": [22.3, -245.83], "diasTransitoDelta": 0, "precioRelativoPct": 92, "costoDesvioUsdPorContenedor": 900, "notas": "Aduana independiente de China continental; mercado de reexportación." },
+  { "id": "MER-KHH", "puerto": "Kaohsiung", "pais": "Taiwán", "region": "asia", "coordenada": [22.6, -239.7], "diasTransitoDelta": -1, "precioRelativoPct": 85, "costoDesvioUsdPorContenedor": 1500, "notas": "Más cerca de la ruta; mercado de menor tamaño para cereza premium." },
+  { "id": "MER-MNL", "puerto": "Manila", "pais": "Filipinas", "region": "asia", "coordenada": [14.6, -239.0], "diasTransitoDelta": -2, "precioRelativoPct": 70, "costoDesvioUsdPorContenedor": 1800, "notas": "Puerto más cercano; precio bajo y demanda limitada." },
+  { "id": "MER-PUS", "puerto": "Busan", "pais": "Corea del Sur", "region": "asia", "coordenada": [35.1, -230.96], "diasTransitoDelta": 1, "precioRelativoPct": 90, "costoDesvioUsdPorContenedor": 2200, "notas": "Exige protocolo fitosanitario específico (verificar certificados)." },
+  { "id": "MER-SGN", "puerto": "Ciudad Ho Chi Minh", "pais": "Vietnam", "region": "asia", "coordenada": [10.7, -253.3], "diasTransitoDelta": 2, "precioRelativoPct": 75, "costoDesvioUsdPorContenedor": 2500, "notas": "Mercado emergente; requiere contraparte comercial confirmada." },
+  { "id": "MER-ALG", "puerto": "Algeciras", "pais": "España", "region": "europa", "coordenada": [36.13, -5.45], "diasTransitoDelta": -4, "precioRelativoPct": 85, "costoDesvioUsdPorContenedor": 1500, "notas": "Hub de transbordo; distribución a Europa del sur." },
+  { "id": "MER-LGW", "puerto": "London Gateway", "pais": "Reino Unido", "region": "europa", "coordenada": [51.5, 0.47], "diasTransitoDelta": 1, "precioRelativoPct": 95, "costoDesvioUsdPorContenedor": 1200, "notas": "Mercado de alto valor para arándano." }
+]
